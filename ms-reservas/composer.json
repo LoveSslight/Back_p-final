@@ -2,10 +2,10 @@
     "name": "restaurante/ms-reservas",
     "description": "Microservicio ms-reservas - Sistema de Reservas y Pedidos Restaurante XYZ",
     "require": {
-        "php": ">=8.2",
+        "php": ">=8.0.2",
         "slim/slim": "4.*",
         "slim/psr7": "^1.6",
-        "illuminate/database": "^12.0"
+        "illuminate/database": "^9.0 || ^10.0 || ^11.0 || ^12.0"
     },
     "autoload": {
         "psr-4": {
